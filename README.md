@@ -108,7 +108,8 @@ print("Sorted by Values:", sorted_by_values)
 ```
 
 ## Sample Output
-<img width="683" height="227" alt="image" src="https://github.com/user-attachments/assets/5bf32ee6-68be-489c-9782-32f765f01631" />
+<img width="925" height="105" alt="image" src="https://github.com/user-attachments/assets/27b489ec-20de-4e24-bf85-ff4a11ba0c2c" />
+
 
 ## Result
 Successfully wrote a Python program that sorts a dictionary's:
