@@ -30,6 +30,9 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
+Name: Bavana G
+
+Reg no: 26018123
 ```py
 my_dict = {'banana': 3, 'apple': 5, 'cherry': 2, 'date': 4}
 sorted_by_keys = dict(sorted(my_dict.items()))
