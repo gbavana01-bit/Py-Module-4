@@ -21,7 +21,8 @@ except IndexError:
 ```
 
 ## Output
-<img width="372" height="187" alt="image" src="https://github.com/user-attachments/assets/df3963ec-e161-42bd-832b-24aefe9dcab2" />
+<img width="912" height="65" alt="image" src="https://github.com/user-attachments/assets/dff7d4e7-df0c-4c5b-9f39-7a3a58bb30b8" />
+
 
 ## Result
 Successfully wrote a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
