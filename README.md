@@ -46,6 +46,19 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
+dict1 = {'a': 1, 'b': 2}
+
+dict2 = {'b': 3, 'c': 4}
+
+
+def merge():
+
+    return {**dict1, **dict2}
+
+
+merged_dict = merge()
+
+print("Merged dictionary:", merged_dict)
 
 ## Output
 <img width="543" height="300" alt="image" src="https://github.com/user-attachments/assets/c70e4e1b-1a1e-481b-bde3-637f6149692e" />
