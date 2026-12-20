@@ -32,6 +32,7 @@ print("Number of lines not starting with 'T':", count)
 ```
 
 ## Output
+
 <img width="802" height="397" alt="image" src="https://github.com/user-attachments/assets/4c7f74ad-96b0-48be-813d-212ffeb9937a" />
 
 ## Result
