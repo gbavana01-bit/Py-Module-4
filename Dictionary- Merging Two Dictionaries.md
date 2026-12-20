@@ -11,19 +11,20 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 ```py
-dict1 = {'a': 1, 'b': 2, 'c': 3}
-dict2 = {'b': 20, 'd': 4}
+dict1 = {'a': 1, 'b': 2}
+dict2 = {'b': 3, 'c': 4}
 
 
 def merge():
-    merged_dict = {**dict1, **dict2}
-    return merged_dict
+    return {**dict1, **dict2}
 
-result = merge()
-print("Merged Dictionary:", result)
+
+merged_dict = merge()
+print("Merged dictionary:", merged_dict)
 ```
 ## Output
-<img width="543" height="300" alt="image" src="https://github.com/user-attachments/assets/c70e4e1b-1a1e-481b-bde3-637f6149692e" />
+<img width="952" height="65" alt="image" src="https://github.com/user-attachments/assets/9c9dc013-eb63-4fbc-8894-d876607a8ff0" />
+
 
 ## Result
 Successfully wrote a Python program that merges **two dictionaries** and combines their key-value pairs.
